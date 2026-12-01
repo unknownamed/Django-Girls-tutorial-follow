@@ -1,8 +1,6 @@
 <a id="project-overview-added"></a>
 
-[프로젝트 안내](#project-overview-added) · [기존 README 전체 내용](#original-readme-preserved)
-
-# Django Blog
+# Django 블로그
 
 **Django Girls 튜토리얼을 따라 구현한 개인 블로그 웹 애플리케이션입니다.**
 
