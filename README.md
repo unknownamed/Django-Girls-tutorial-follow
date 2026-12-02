@@ -10,9 +10,9 @@
 
 ## 동작 미리보기
 
-<a href="images/웹동작영상.gif"><img src="images/웹동작영상.gif" width="720" alt="Django 블로그의 실제 웹 동작 녹화"></a>
+<a href="https://cdn.jsdelivr.net/gh/unknownamed/Django-Girls-tutorial-follow@1c6a2ee2604ffd19ba2cf8a053b34b99ea73be9d/docs/demo/playback.mp4"><img src="images/웹동작영상.gif" width="720" alt="Django 블로그의 실제 웹 동작 녹화"></a>
 
-[시연 영상 재생](docs/demo/playback.mp4)
+[시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Django-Girls-tutorial-follow@1c6a2ee2604ffd19ba2cf8a053b34b99ea73be9d/docs/demo/playback.mp4)
 
 > 기존에 촬영한 데스크톱 웹 동작 GIF입니다. 구현 단계별 화면은 전체 튜토리얼 기록에서 확인할 수 있습니다.
 
