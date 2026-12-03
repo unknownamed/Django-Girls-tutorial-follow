@@ -4,10 +4,6 @@
 
 글 목록·상세 화면과 작성·수정 폼을 만들며 Django의 모델, 뷰, URL, 템플릿이 연결되는 과정을 학습했습니다.
 
-`Python` · `Django 6.0.4` · `SQLite` · `Django Templates` · `Bootstrap`
-
-[전체 튜토리얼 기록](LEARNING-NOTES.md) · [이어서 만든 REST API](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework)
-
 ## 동작 미리보기
 
 <img src="images/웹동작영상.gif" width="720" alt="Django 블로그의 실제 웹 동작 녹화">
@@ -15,6 +11,10 @@
 [시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Django-Girls-tutorial-follow@1c6a2ee2604ffd19ba2cf8a053b34b99ea73be9d/docs/demo/playback.mp4)
 
 > 기존에 촬영한 데스크톱 웹 동작 GIF입니다. 구현 단계별 화면은 전체 튜토리얼 기록에서 확인할 수 있습니다.
+
+`Python` · `Django 6.0.4` · `SQLite` · `Django Templates` · `Bootstrap`
+
+[전체 튜토리얼 기록](LEARNING-NOTES.md) · [이어서 만든 REST API](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework)
 
 ## 주요 기능
 
