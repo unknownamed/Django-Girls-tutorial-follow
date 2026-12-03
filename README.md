@@ -16,6 +16,12 @@
 
 [전체 튜토리얼 기록](LEARNING-NOTES.md) · [이어서 만든 REST API](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework)
 
+## 글을 고쳤을 때 새 글이 하나 더 생기지 않는 이유
+
+로그인한 작성자가 글을 처음 저장하면 폼이 제목과 본문을 검증합니다. 뷰는 `save(commit=False)`로 객체를 먼저 받아 작성자와 게시 시각을 채운 뒤 DB에 저장합니다. 저장을 마치면 새 글의 기본 키를 사용해 상세 페이지로 이동합니다. 목록은 게시 시각의 역순으로 정렬합니다.
+
+수정 화면도 같은 폼과 템플릿을 씁니다. 차이는 주소에 들어 있는 기본 키로 기존 글을 찾고 `PostForm(..., instance=post)`를 구성한다는 점입니다. 그래서 수정한 제목은 기존 글의 상세 주소에서 보입니다. 없는 글의 상세·수정 주소는 `get_object_or_404`에서 처리합니다. 작성 화면과 수정 화면을 나란히 읽으면, 같은 입력 폼이 언제 새 행을 만들고 언제 기존 행을 고치는지 알 수 있습니다. [폼](blog/forms.py) · [작성·수정 뷰](blog/views.py) · [URL 연결](blog/urls.py)
+
 ## 주요 기능
 
 | 화면 | 경로 | 내용 |
